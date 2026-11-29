@@ -4,6 +4,7 @@ import java.util.Scanner;
 
 public class FrequencyofArray {
     public static void main(String[] args) {
+    System.out.println("Frequency in Array");
     Scanner sc=new Scanner(System.in);
     int n=sc.nextInt();
     int[] array=new int[n];
