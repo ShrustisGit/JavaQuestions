@@ -20,7 +20,7 @@ public class AvgofRow {
                 sum=sum+array[i][j];
             }
             int avg=sum/row;
-            System.out.println(avg);
+            System.out.println("Avg of row" +i +" = "+avg);
         }
     }
 }
