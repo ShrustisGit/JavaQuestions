@@ -1,4 +1,4 @@
-package JavaQuestions.Revision.Array;
+package JavaQuestions.Revision.Array2D;
 
 import java.util.Scanner;
 
