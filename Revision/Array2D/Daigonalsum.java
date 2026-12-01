@@ -3,6 +3,7 @@ package JavaQuestions.Revision.Array2D;
 import java.util.Scanner;
 public class Daigonalsum {
     public static void main(String[] args) {
+        System.out.println("daigonal sum");
         Scanner sc=new Scanner(System.in);
         int rows=sc.nextInt();
         int cols=sc.nextInt();
