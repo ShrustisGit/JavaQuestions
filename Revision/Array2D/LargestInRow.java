@@ -5,6 +5,7 @@ import java.util.Scanner;
 public class LargestInRow {
     public static void main(String[] args) {
         Scanner sc=new Scanner(System.in);
+        System.out.println("Largest in row");
         int rows=sc.nextInt();
         int cols=sc.nextInt();
         int[][] array=new int[rows][cols];
