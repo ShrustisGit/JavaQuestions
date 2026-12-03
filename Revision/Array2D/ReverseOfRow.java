@@ -4,6 +4,7 @@ import java.util.Scanner;
 
 public class ReverseOfRow {
     public static void main(String[] args) {
+        System.out.println("Reverse Row");
         Scanner sc=new Scanner(System.in);
         int rows=sc.nextInt();
         int cols=sc.nextInt();
