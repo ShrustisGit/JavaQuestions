@@ -4,6 +4,7 @@ import java.util.Scanner;
 
 public class SameMatricsornot {
     public static void main(String[] args) {
+        System.out.println("Same Matrics or Not");
         Scanner sc=new Scanner(System.in);
         int rows=sc.nextInt();
         int cols=sc.nextInt();
