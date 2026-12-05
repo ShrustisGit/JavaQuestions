@@ -5,6 +5,7 @@ import java.util.Scanner;
 //sum of opposite daigonal 
 public class Secondarysum {
     public static void main(String[] args) {
+        System.out.println("Secondarysum");
         Scanner sc=new Scanner(System.in);
         int rows=sc.nextInt();
         int cols=sc.nextInt();
