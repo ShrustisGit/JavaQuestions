@@ -4,6 +4,7 @@ import java.util.Scanner;
 
 public class SumOfBoundary {
     public static void main(String[] args) {
+        System.out.println("SumOfBoundary");
         Scanner sc=new Scanner(System.in);
         int rows=sc.nextInt();
         int cols=sc.nextInt();
