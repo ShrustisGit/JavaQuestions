@@ -4,6 +4,7 @@ import java.util.Scanner;
 
 public class SumOfCol {
     public static void main(String[] args) {
+        System.out.println("SumOfCol");
         Scanner sc=new Scanner(System.in);
         int rows=sc.nextInt();
         int cols=sc.nextInt();
