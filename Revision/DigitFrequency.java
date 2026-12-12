@@ -4,6 +4,7 @@ import java.util.Scanner;
 public class DigitFrequency {
     public static void main(String[] args) {
         System.out.println("DigitFrequency");
+        System.out.println("DigitFrequency");
 
         Scanner sc = new Scanner(System.in);
 
