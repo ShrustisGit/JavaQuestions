@@ -4,6 +4,7 @@ import java.util.Scanner;
 
 public class Harshandnum {
     public static void main(String[] args) {
+        System.out.println("Harshandnum");
         Scanner sc=new Scanner(System.in);
         int n=sc.nextInt();
         int sum=0;
