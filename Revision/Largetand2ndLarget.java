@@ -4,6 +4,7 @@ import java.util.Scanner;
 
 public class Largetand2ndLarget {
     public static void main(String[] args) {
+        System.out.println("Largetand2ndLarget");
         Scanner sc=new Scanner(System.in);
         int n=sc.nextInt();
         int largest=-1;
