@@ -4,6 +4,7 @@ import java.util.Scanner;
 
 public class AutomorphicNumber {
     public static void main(String[] args) {
+        System.out.println("AutomorphicNumber");
 
         Scanner sc = new Scanner(System.in);
 
