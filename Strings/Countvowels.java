@@ -4,6 +4,7 @@ import java.util.Scanner;
 
 public class Countvowels {
     public static void main(String[] args) {
+        System.out.println("Countvowels");
         Scanner sc=new Scanner(System.in);
         String str=sc.nextLine().toLowerCase();
         int vowel=0;
