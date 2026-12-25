@@ -2,6 +2,7 @@ package JavaQuestions.Strings;
 
 public class FindNonRepeatingChar {
     public static void main(String[] args) {
+        System.out.println("FindNonRepeatingChar");
         String str="abcdabcee";
         for(int i=0;i<str.length();i++){
             char ch=str.charAt(i);
