@@ -5,6 +5,7 @@ import java.util.Scanner;
 
 public class FrequencyofEachCharacter {
     public static void main(String[] args) {
+        System.out.println("FrequencyofEachCharacter");
 
         Scanner sc = new Scanner(System.in);
 
