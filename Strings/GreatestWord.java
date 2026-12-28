@@ -4,6 +4,7 @@ import java.util.Scanner;
 
 public class GreatestWord {
     public static void main(String[] args) {
+        System.out.println("GreatestWord");
         Scanner sc=new Scanner(System.in);
         String str=sc.nextLine();
         str=str.trim();
